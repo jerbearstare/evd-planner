@@ -1,4 +1,4 @@
-# Scheduler
+# evd-planner
 
 Lightweight team manpower scheduler.
 
