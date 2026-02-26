@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>evd-planner mockup (excel-mirror)</title>
+<style>
+  body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f3f5f7;color:#222}
+  .wrap{padding:14px}
+  .card{background:#fff;border:1px solid #d8dde3;border-radius:8px;padding:12px;margin-bottom:12px}
+  .title{font-size:20px;font-weight:700;margin:0 0 8px}
+  .sub{font-size:12px;color:#555;margin:0}
+  .gate{display:flex;gap:8px;align-items:center}
+  .gate input{padding:8px;border:1px solid #bfc7d0;border-radius:6px}
+  .gate button{padding:8px 12px;border:0;border-radius:6px;background:#1f6feb;color:#fff}
+
+  .sheet-wrap{overflow:auto;border:1px solid #cfd6df;border-radius:8px;background:#fff}
+  table.sheet{border-collapse:collapse;min-width:1400px;width:100%}
+  .sheet th,.sheet td{border:1px solid #d9dee5;padding:4px 6px;vertical-align:top;font-size:12px;line-height:1.25}
+  .sheet thead th{background:#f6f8fb;font-weight:700;text-align:center;position:sticky;top:0;z-index:2}
+  .name-col{position:sticky;left:0;background:#f9fbff;z-index:1;min-width:170px;max-width:170px;font-weight:600}
+  .day-col{min-width:210px}
+  .jobs{display:flex;flex-direction:column;gap:4px}
+  .job{display:inline-block;background:#edf4ff;border:1px solid #b8d2ff;border-radius:4px;padding:2px 5px;font-weight:600}
+  .note{color:#333}
+
+  .band-yellow{background:#fff79a !important}
+  .band-gold{background:#ffd86a !important}
+  .band-green{background:#8af7b5 !important}
+  .band-red{background:#ff6a6a !important;color:#111}
+
+  .section{font-weight:700;background:#f0f4f8}
+  .legend{font-size:12px;color:#444;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1 class="title">evd-planner — Excel-mirror mockup</h1>
+    <p class="sub">Anonymized names only. Mirrors your manpower sheet style: name rail + daily columns + free-text stacked job entries + lower queue sections.</p>
+    <div class="gate" style="margin-top:10px">
+      <strong>Shared password gate:</strong>
+      <input type="password" placeholder="Team password" />
+      <button>Unlock</button>
+    </div>
+  </div>
+
+  <div class="sheet-wrap">
+    <table class="sheet">
+      <thead>
+        <tr>
+          <th class="name-col">Name</th>
+          <th class="day-col">2026-02-24</th>
+          <th class="day-col">2026-02-25</th>
+          <th class="day-col">2026-02-26</th>
+          <th class="day-col">2026-02-27</th>
+          <th class="day-col">2026-02-28</th>
+          <th class="day-col">2026-03-01</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="name-col band-yellow">Tech 01</td>
+          <td><div class="jobs"><span class="job">26-01-045</span><span class="note">LOOK AT 26-01-013 DATA TO MODEL</span></div></td>
+          <td><div class="jobs"><span class="job">25-01-008</span><span class="job">26-01-032</span></div></td>
+          <td><span class="job">25-01-008</span> TP LIST / REDLINES</td>
+          <td class="band-red"></td><td class="band-red"></td><td class="band-red"></td>
+        </tr>
+        <tr>
+          <td class="name-col band-yellow">Tech 02</td>
+          <td><span class="job">25-15-001</span> MOD SCANNING</td>
+          <td><span class="job">25-15-001</span> DATA</td>
+          <td><span class="job">25-15-001</span> DATA</td>
+          <td></td><td class="band-red"></td><td class="band-red"></td>
+        </tr>
+        <tr>
+          <td class="name-col band-yellow">Tech 03</td>
+          <td><span class="job">26-01-033</span> CHECKING</td>
+          <td><span class="job">26-01-033</span> CHECKING</td>
+          <td><span class="job">26-01-043</span> / <span class="job">26-01-126</span></td>
+          <td></td><td></td><td class="band-red"></td>
+        </tr>
+        <tr>
+          <td class="name-col band-gold">Tech 04</td>
+          <td><span class="job">25-01-108</span> RUNNING</td>
+          <td><span class="job">25-01-108</span> RUNNING</td>
+          <td><span class="job">25-01-108</span> RUNNING</td>
+          <td><span class="job">25-01-108</span> RUNNING</td>
+          <td></td><td></td>
+        </tr>
+        <tr>
+          <td class="name-col band-gold">Tech 05</td>
+          <td>OFFICE</td>
+          <td>OFFICE</td>
+          <td>OFFICE</td>
+          <td>OFFICE</td>
+          <td></td><td>OFF</td>
+        </tr>
+
+        <tr><td class="name-col section" colspan="7">JOBS KICKED OFF / NOT IN DRAFTING</td></tr>
+        <tr>
+          <td class="name-col">Queue A</td>
+          <td colspan="2">26-01-031 MODEL / 26-01-025 STEEL</td>
+          <td colspan="2">CNRL AS-BUILD ESTIMATE</td>
+          <td colspan="2"></td>
+        </tr>
+        <tr>
+          <td class="name-col">Queue B</td>
+          <td colspan="2">26-01-029 PINNING TBD</td>
+          <td colspan="2">25-01-126 IFC PACKAGE CHECK</td>
+          <td colspan="2"></td>
+        </tr>
+
+        <tr><td class="name-col section band-yellow" colspan="7">POTENTIAL JOBS COMING UP</td></tr>
+        <tr><td class="name-col">Potential 01</td><td colspan="6">HWN ASBUILT / FOLLOW UP ON ADDITIONS</td></tr>
+        <tr><td class="name-col">Potential 02</td><td colspan="6">OBSIDIAN ENGINEERING FOLLOW UP</td></tr>
+
+        <tr><td class="name-col section band-green" colspan="7">COMPLETE PROJECTS / FOLLOW UPS</td></tr>
+        <tr><td class="name-col">Complete 01</td><td colspan="6">TECH TREE / CHANACO / CDE ENGINEERING FOLLOW UPS</td></tr>
+
+        <tr><td class="name-col section" colspan="7">SITE WORK TO BE DONE</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <strong>Job number legend</strong>
+    <p class="legend"><span class="job">26-01-045</span> = 2026 / CNRL group / 45th project sequence.</p>
+    <p class="legend">This mockup intentionally preserves spreadsheet-like free text in cells so adoption is easy.</p>
+  </div>
+</div>
+</body>
+</html>
